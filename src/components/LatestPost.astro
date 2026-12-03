@@ -2,12 +2,13 @@
 import { getCollection } from "astro:content";
 import type { CollectionEntry } from "astro:content";
 import Thumbnail from "./Thumbnail.astro";
+import { isPublished } from "../lib/drafts";
 
 // Same ordering as the blog index: newest date first, then highest post number.
 const postNumber = (post: CollectionEntry<"blog">) =>
   Number(post.id.split("/")[0]) || 0;
 
-const post = (await getCollection("blog", ({ data }) => !data.draft)).sort(
+const post = (await getCollection("blog", isPublished)).sort(
   (a, b) =>
     new Date(b.data.date).getTime() - new Date(a.data.date).getTime() ||
     postNumber(b) - postNumber(a),

@@ -54,6 +54,7 @@
   .btn-primary:hover { opacity: 0.9; }
   .btn-outline { display: inline-flex; align-items: center; gap: 0.5rem; border: 1px solid var(--accent); color: var(--accent); font-family: var(--font-mono); font-weight: 500; padding: 0.625rem 1.25rem; border-radius: 0.5rem; transition: all 0.2s; }
   .btn-outline:hover { background-color: var(--accent); color: var(--bg); }
+  .draft-banner { background-color: #dc2626; color: #ffffff; }
 }
 
 .prose-content h1, .prose-content h2, .prose-content h3 { font-family: var(--font-display); color: var(--text); margin-top: 2rem; margin-bottom: 0.75rem; font-weight: 700; }
