@@ -302,5 +302,13 @@
     "branch": "claude/draft-blog-post-visibility-9e34da",
     "title": "Show draft blog posts in dev only, with a red draft banner",
     "status": "ok"
+  },
+  "43": {
+    "number": 43,
+    "sha": "637c24364069e9486b6f33215adfba2744b9650a",
+    "date": "2026-12-03T19:16:50Z",
+    "branch": "claude/future-posts-draft-folder-fd5d38",
+    "title": "Add dev-only Future posts page for drafts",
+    "status": "ok"
   }
 }
