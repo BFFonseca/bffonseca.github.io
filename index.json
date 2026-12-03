@@ -294,5 +294,13 @@
     "branch": "content-update",
     "title": "Content update",
     "status": "ok"
+  },
+  "42": {
+    "number": 42,
+    "sha": "924f1072bea42ae6d6b253196858daadf403676b",
+    "date": "2026-12-03T17:26:52Z",
+    "branch": "claude/draft-blog-post-visibility-9e34da",
+    "title": "Show draft blog posts in dev only, with a red draft banner",
+    "status": "ok"
   }
 }
