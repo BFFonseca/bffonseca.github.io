@@ -23,6 +23,6 @@ const posts = sortPosts(await getCollection("blog", isPublished));
       )
     }
 
-    <PostList posts={posts} basePath="/blog" empty="// no posts yet. coming soon." />
+    <PostList posts={posts} basePath="/blog" empty="// no posts yet. coming soon." draftTag />
   </section>
 </BaseLayout>

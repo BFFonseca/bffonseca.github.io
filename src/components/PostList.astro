@@ -8,9 +8,10 @@ interface Props {
   posts: CollectionEntry<"blog">[];
   basePath: string; // e.g. "/blog" -> cards link to /blog/<slug>
   empty: string;    // shown when there are no posts
+  draftTag?: boolean; // show a red "Draft" tag after the title of draft posts
 }
 
-const { posts, basePath, empty } = Astro.props;
+const { posts, basePath, empty, draftTag = false } = Astro.props;
 ---
 
 {
@@ -23,6 +24,11 @@ const { posts, basePath, empty } = Astro.props;
           <div class="flex items-start justify-between gap-4 mb-2">
             <h2 class="font-display text-xl font-semibold t-text group-hover-accent transition-colors">
               {post.data.title}
+              {draftTag && post.data.draft && (
+                <span class="draft-banner whitespace-nowrap font-mono text-xs font-semibold px-2 py-0.5 rounded ml-2 align-middle">
+                  Draft
+                </span>
+              )}
             </h2>
             <time class="font-mono text-xs t-muted shrink-0 mt-1">
               {post.data.date}
