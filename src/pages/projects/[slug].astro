@@ -2,6 +2,7 @@
 import { getCollection, render } from "astro:content";
 import ImageCarousels from "../../components/ImageCarousels.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import { isPublished } from "../../lib/drafts";
 import ProjectSidebar from "../../components/ProjectSidebar.astro";
 import ViewCount from "../../components/ViewCount.astro";
 import Thumbnail from "../../components/Thumbnail.astro";
@@ -25,7 +26,7 @@ const blogPosts = await getCollection("blog");
 const relatedPosts = blogPosts
   .filter((post) => {
     return (
-      project.data.relatedTag && post.data.tags?.includes(project.data.relatedTag) && !post.data.draft
+      project.data.relatedTag && post.data.tags?.includes(project.data.relatedTag) && isPublished(post)
     );
   })
   .sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime());
