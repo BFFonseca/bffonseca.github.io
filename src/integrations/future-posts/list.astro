@@ -1,0 +1,28 @@
+---
+// Dev-only page (see ./index.ts): lists the drafts in content/blog/future-posts/.
+import { getCollection } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import PostList from "../../components/PostList.astro";
+import { isFuturePost, sortPosts } from "../../lib/drafts";
+
+const posts = sortPosts(await getCollection("blog", isFuturePost));
+---
+
+<BaseLayout title="Future posts" description="Drafts for future posts (dev only).">
+  <section>
+    <a
+      href="/blog"
+      class="font-mono text-sm t-muted hover-accent transition-colors mb-8 inline-block"
+    >
+      ← back to blog
+    </a>
+    <h1 class="section-title text-4xl mb-2">Future posts</h1>
+    <p class="led-accent text-sm mb-12">// drafts in content/blog/future-posts (dev only)</p>
+
+    <PostList
+      posts={posts}
+      basePath="/future-posts"
+      empty="// no future posts."
+    />
+  </section>
+</BaseLayout>

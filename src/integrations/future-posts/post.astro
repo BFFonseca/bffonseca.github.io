@@ -1,0 +1,21 @@
+---
+// Dev-only page (see ./index.ts): a single draft from content/blog/future-posts/.
+import { getCollection } from "astro:content";
+import PostPage from "../../components/PostPage.astro";
+import { isFuturePost, postSlug } from "../../lib/drafts";
+
+export async function getStaticPaths() {
+  const posts = await getCollection("blog", isFuturePost);
+  return posts.map((post) => ({ params: { slug: postSlug(post) }, props: { post } }));
+}
+
+const { post } = Astro.props;
+---
+
+<PostPage
+  post={post}
+  backHref="/future-posts"
+  backLabel="back to future posts"
+  banner="Future post (draft)"
+  future
+/>
