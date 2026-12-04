@@ -8,7 +8,7 @@ draft: false
 
 An update on the state of things.
 
-## Hey there..! 👋
+## Hey There..! 👋
 
 <!-- A short paragraph on what you've been working on or thinking about.
      No need for a hook — this is a checkpoint, not a story. -->
@@ -25,7 +25,7 @@ It's also my birthday in a couple weeks so I've been busy with that.
 
 Oh *by the way*, have I mentioned that Forza Horizon 6 came out? *That's been a time sink...*
 
-## Where we're at
+## Where We're At
 
 <!-- Current state of whatever you're updating on.
      One project or several, doesn't matter. Keep it conversational. -->

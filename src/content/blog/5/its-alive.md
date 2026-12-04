@@ -17,9 +17,9 @@ thumbnailCrop:
       image: 'none'
 ---
 
-## It's alive!!
+## It's Alive!!
 
-### It's official! The [debugled.com](https://www.debugled.com) website is up and running!!
+### It's Official! The [debugled.com](https://www.debugled.com) Website is Up and Running!!
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/BFFonseca/bffonseca.github.io/refs/heads/main/src/content/blog/5/media/1784650383489.gif" alt="Celebration dance" />
@@ -31,7 +31,7 @@ It feels like it has been a long journey to get here. But damn, was it worth it!
 
 The website is starting to take shape now that is is more populated. There are 4 published projects and this is the 5th blog post. Feels good to finally see some content here!
 
-## Next steps
+## Next Steps
 
 Now that the website has a proper domain and isn't living on my github page, it is time to polish it up, keep adding content and then send it out into the world!
 
@@ -41,4 +41,4 @@ I'm still not completely sold on the current UI, so I might focus on that after 
 
 I've been solely focused on the website for 2 days now, so I'll be focusing on the projects for the rest of the week so I can make some good progress on them. I'll be back later for some more updates!
 
-### Until then, have fun! ✌
+### Until Then, Have Fun! ✌

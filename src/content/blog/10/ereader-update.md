@@ -30,7 +30,7 @@ And so I flashed the [QuotaFrame](https://quotaframe.com/en/) firmware on it. Th
 
 And boy what a ride that was. 
 
-## How it all connects
+## How It All Connects
 
 First, let me just start by prefacing this that to get this working, There are 3 components to it: The **QuotaFrame FW** (for which the repo is pretty generous I might add, with 6 ESP32-based supported boards), the desktop Bluetooth connecting app **QuotaFrame Bridge** and the usage tracker itself **CodexBar**.
 

@@ -6,7 +6,7 @@ tags: ['update', 'milestone', 'hardware', 'project-home-server', 'project-psu-re
 draft: false
 ---
 
-## Update on things
+## Update on Things
 
 Switch review project finished, got a new camera and lens, some vacations, lots of photos taken, website UI updates, PSU soldered and exploded, Linux server assembled and working. 
 
@@ -74,7 +74,7 @@ I've since built the Server, installed Ubuntu Server 26.04.1 LTS on ZFS so I can
 </p>
 
 
-### Small backend update with big implications
+### Small Backend Update with Big Implications
 While I was writting this, I got tired of how long npm took to launch the local server I use to preview the website before pushing changes to main.
 
 I noticed the npm server took >2 minutes to launch on WSL. So I asked Claude if I could run in on Power Shell, since I'm on Windows when I write content for the website. While we're at it, I want a single command and an executable file that will launch the website locally through Power Shell, for efficiency.
@@ -103,7 +103,7 @@ For now my plan is to repaste the GPU and stress test it again. Some people repo
 
 If that's not enough, I'll consider buying a couple of good fans, since the only ones I have are the stock and a random 9mm fan I had lying around. Neither of them with PWM. That combined with this case's infamous bad air flow, really doesn't refresh the GPU enough.
 
-### Website updates
+### Website Updates
 I've been very inconsistent on blog posts and project updates so far. I want to change that.
 My goal right now is to do at least a blog post a week and update the projects at least twice a month.
 

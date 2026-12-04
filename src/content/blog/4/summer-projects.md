@@ -6,7 +6,7 @@ tags: ['update', 'hardware', 'project-switch-review', 'project-home-server', 'pr
 draft: false
 ---
 
-## What's cookin'?
+## What's Cookin'?
 
 2 Blogposts *AND* 3 projects in the same day?! Is it christmas already?!
 
@@ -30,7 +30,7 @@ As a side-quest to this whole self hosting Server build, I remembered I have an 
 Thankfully, [Reddit was a lot of help](https://www.reddit.com/r/ElectronicsRepair/comments/1uqz15b/help_repairing_a_seasonic_ssr650gb_s12iii650/). I now have some next steps to take and I'm just, again, waiting to finish the Switch Review video.
 
 
-### Website & others
+### Website & Others
 I took today off to write up all these projects and blog posts to try and reduce the backlog for this website :')
 
 I've been doing some other random stuff, like installing a washing machine cabinet door, working out, baking bread or just enjoying the summer and going to the beach for a couple hours. These things don't take much time on their own, but it adds up.

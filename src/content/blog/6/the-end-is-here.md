@@ -22,7 +22,7 @@ Some parts were definitely hard to push through. I remember having the video abo
 
 I talk more in-depth about this on [the project page](/projects/project-switch-review).
 
-## What I think I learned and what I might have maybe actually learned
+## What I Think I Learned and What I Might Have Maybe Actually Learned
 
 *Well, that's a mouthfull.* Any ways.
 

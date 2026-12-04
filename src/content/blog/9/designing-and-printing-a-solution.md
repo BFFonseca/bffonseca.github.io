@@ -1,5 +1,5 @@
 ---
-title: 'Designing and printing a solution'
+title: 'Designing and Printing a Solution'
 description: '📏 I bought the wrong size PDU for my mini 3d printed Rack. Might as well print a fix for it.'
 date: '2026-11-12'
 tags: ['3D-design', '3D-printing', 'autodesk-fusion', 'lab-rax']
@@ -30,7 +30,7 @@ I failed to notice that this PDU was, in fact, not 10" long, but 9.4".
 
 So this left me with a PDU I couldn't install in my rack 🙃
 
-## Why do I even need this special power strip?
+## Why do I Even Need This Special Power Strip?
 
 Last year, I 3D printed [a small 10" rack](https://makerworld.com/en/models/1294480-lab-rax-10-server-rack-5u?from=search#profileId-1325352) for my home lab. 
 
@@ -43,7 +43,7 @@ For organization's sake, I bought a PDU so all my devices were neatly connected 
 A dedicated PDU means everything's connected to 1 single point and I have only 1 power cable coming out of the rack. This makes it easier to move the rack or diagnose any issues with a device.
 
 
-## 1" makes a difference
+## 1" Makes a Difference
 
 If anyone's ever told you that size doesn't matter, they lied. 
 
@@ -52,7 +52,7 @@ The PDU I bought is 9.4" (23.8cm) long end to end. Now for the more astute of my
 ![PDU too short for a 10" rack](media/pdu_too_short.png)
 
 
-## How I fixed this
+## How I Fixed This
 
 Now, any other person might've just returned the PDU and gotten a larger one when they found out about the size issue.
 
@@ -77,7 +77,7 @@ If I print it lying down, it will still require supports in the inside of the C 
 
 I felt it was unecessarily complex. And if there's one thing I've learned in 7 years working is that there *is* such a thing as over-engineering.
 
-## Re-design and solution
+## Re-design and Solution
 
 After some minutes of consideration and looking at the front panels I had installed on my rack, I decided I should just simplify the design and make it simillar to what already worked.
 
@@ -100,7 +100,7 @@ Then I just had to export it, load it up in OrcaSlicer and send it off to the pr
 
 It installed nicely. Could've maybe use less screws, but this way it looks better. Granted it's facing a wall, but it just gives me peace of mind 😅
 
-## Wrapping up
+## Wrapping Up
 
 It's good to think about creative solutions and design out of the ordinary solutions. 
 
@@ -112,7 +112,7 @@ It's looking good and made me feel like upgrading the rack more. I'm thinking of
 
 ![Fully assembled Lab Rax](media/labrax_assembled.png)
 
-## What's Next
+## Next Steps
 For the rack/network setup:
  - Install the wall RJ45 plug (just bought some hardware for this)
  - Redesign and print the Switch + Pi holder
